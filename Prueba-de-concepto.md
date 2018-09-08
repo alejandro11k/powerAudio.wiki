@@ -3,7 +3,7 @@ Prueba de concepto
 
 **Tarea**
 ---------
- Como usuario quiero poder iniciar y parar el metronomo a gusto y persibir que el tiempo es correcto/constante.
+ Como usuario quiero poder iniciar y parar el metrónomo a gusto y percibir que el tiempo es correcto/constante.
 
 **Pasos a seguir**
 ------------------
