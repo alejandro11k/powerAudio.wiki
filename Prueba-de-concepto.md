@@ -18,7 +18,7 @@ Prueba de concepto
 **Extras**
 
  El sonido y el tiempo del metronomo se encuentran predefinidos en la aplicacion. Se trabajo en una interfaz simple para cambiar estos parametros (branch pocv2) pero esto afecta el rendimiento de la aplicacion.
- Para cambiar alguno de los parametros o ambos se necesita no haber corrido aun el metronomo o recargar la aplicacion.
+ Para cambiar alguno de los parametros o ambos se necesita no haber corrido aun el metronomo o recargar la aplicacion (Ctrl+R).
 
 ## Arquitectura
  
