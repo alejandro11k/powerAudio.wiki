@@ -28,3 +28,5 @@ Prueba de concepto
  
  Vue Material https://vuematerial.io/
 
+ https://hoch.io/ -> https://docs.google.com/presentation/d/11OZyHyWRTWOCETW4x7m5gCPNSdSl9HevCQ1aiR_0xFE/edit#slide=id.gc6f73a04f_0_0
+
