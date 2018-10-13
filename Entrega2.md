@@ -24,6 +24,10 @@ Deslizar el slide con la leyenda vol para ajustar el volumen, devajo vera un val
 
 Debajo de la leyenda sound se encuentran dos radial, pudiendo seleccionar uno a la vez.
 
+#### Como usuario quiero saber si el metronomo funciona en mi navegador
+
+Se visualizar en la parte inferior si el navegador soporta audioWorklet, este chequeo se realiza cada vez que se recarga la pagina
+
 #### Extra
 
 Prototipada do la funcionalidad de limitar el tiempo del metronomo principal, desde la consola del navegador escribir b(valor) donde un valor > a 0 determina la cantidad de beats del metronomo antes de que este se detenga
