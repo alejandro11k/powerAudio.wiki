@@ -26,6 +26,8 @@ Debajo de la leyenda sound se encuentran dos radial, pudiendo seleccionar uno a 
 
 #### Extra
 
+Prototipada do la funcionalidad de limitar el tiempo del metronomo principal, desde la consola del navegador escribir b(valor) donde un valor > a 0 determina la cantidad de beats del metronomo antes de que este se detenga
+
 Prototipado de la funcionalidad de rutinas de motronomo, desde la consola del navegador escribir s.test()
 
 ## Demo
