@@ -4,6 +4,9 @@ Entrega3
 **Tareas y procedimientos**
 ---------------------------
 
+Se pueden agregar, borrar y modificar el orden de elementos de la lista del Scheduler
+Cada elemento esta definido por Bpm, tiempo de ejecucion y sonido seleccionado.
+
 ## Demo
 
 https://power-audio.netlify.com/
