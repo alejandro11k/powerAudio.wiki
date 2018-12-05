@@ -26,6 +26,8 @@ https://github.com/alejandro11k/powerAudio/tree/entrega3
  netlify: https://www.netlify.com/
 
  html5 https://www.w3.org/TR/html5/
+
  vueJs: https://vuejs.org/
+
  vue-material: https://vuematerial.io/
 
