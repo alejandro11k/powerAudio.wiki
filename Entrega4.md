@@ -47,7 +47,9 @@ https://github.com/alejandro11k/powerAudio/tree/entrega4
  javascript: http://exploringjs.com/es6.html
 
  vueJs: https://vuejs.org/
+
  vuex: https://vuex.vuejs.org
+
  vue-material: https://vuematerial.io/
  
  netlify: https://www.netlify.com/
