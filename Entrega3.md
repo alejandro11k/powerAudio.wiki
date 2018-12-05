@@ -4,6 +4,8 @@ Entrega3
 **Tareas y procedimientos**
 ---------------------------
 
+Se rediseño completamente la interface utilizando vueJS + vue-material
+
 Se pueden agregar, borrar y modificar el orden de elementos de la lista del Scheduler
 Cada elemento esta definido por Bpm, tiempo de ejecucion y sonido seleccionado.
 

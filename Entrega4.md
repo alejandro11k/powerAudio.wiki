@@ -16,7 +16,7 @@ Al presionar duarnte 2 segundos el boton + que se utiliza para agregar elementos
 
 Cuando el metronomo no esta en funcionamiento muestra el icono ▹ y una vez accionado este se muesta ■ en color rojo
 
-#### Como usuario quiero poder elegir que uno o dos beats que suenen diferente cada x pulsos
+#### Como usuario quiero poder elegir que uno o dos beats suenen diferente cada x pulsos
 
 Ajustar los numeros deseados utilizando los botons +/- que se encuentran en la parte inferior-derecha de la pantalla. Esto puede realizarse antes de iniciar el metronomo, durante e icluso mientras la opcion propia esta en ejecucion. 
 
